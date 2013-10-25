@@ -4,4 +4,4 @@ Your application will function normally in debug mode but the extra output can m
 
 The key data will be passed through to the 'keypress' and 'before_proc' methods for you to add extra functionality to your code.
 
-[Contents](Contents)
+[Contents](Contents) | [Processing](Processing)
