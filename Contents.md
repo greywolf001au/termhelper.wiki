@@ -3,3 +3,5 @@
 * [Install](Install)
 * [Settings](Settings)
 * [Debug Mode](Debug Mode)
+* [Processing](Processing)
+* [Examples](Examples)
