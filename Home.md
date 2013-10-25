@@ -1,4 +1,4 @@
-Welcome to the termhelper wiki!
+### Welcome to the termhelper wiki!
 
 [Termhelper](https://npmjs.org/package/termhelper) is a NodeJS module designed to ease processing of key and line input events with several methods making working in the terminal much easier such as prompts, running terminal programs and keeping command history.
 
@@ -8,7 +8,7 @@ If you are experiencing problems with Termhelper you can log an issue [here](iss
 
 For general help or if you would like a method included please contact GreyWolf via the EPCIT IRC server. 
 
-##IRC server details
+### IRC server details
 
     Server: irc.epcit.biz
     Port: 6667
