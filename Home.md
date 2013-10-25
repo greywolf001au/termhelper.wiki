@@ -13,4 +13,4 @@ For general help or if you would like a method included please contact GreyWolf 
     Channel: #nodejs
     MemoServ: memoserv
 
-[Contents](Contents)
+[Contents](Contents) | [Next](Install)
