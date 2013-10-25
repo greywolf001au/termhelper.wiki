@@ -1,5 +1,5 @@
-* [Home](Home)Home
-* Contents
-* Install
-* Settings
-* Debug Mode
+* [Home](Home)
+* [Contents](Contents)
+* [Install](Install)
+* [Settings](Settings)
+* [Debug Mode](Debug Mode)
