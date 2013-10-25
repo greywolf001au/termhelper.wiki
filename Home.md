@@ -6,7 +6,7 @@ This wiki will be updated at a later date with examples for many commands but un
 
 If you are experiencing problems with Termhelper you can log an issue [here](issues)
 
-For general help or if you would like a method included please contact GreyWolf via the EPCIT IRC server. IRC server details are:
+For general help or if you would like a method included please contact GreyWolf via the EPCIT IRC server. #IRC server details#
 
     Server: irc.epcit.biz
     Port: 6667
