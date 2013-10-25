@@ -21,3 +21,5 @@ You may also toggle individual settings in the following manner:
     term.set('settings', 'debug', true)
 
 Changing settings in this manner will allow your application to be installed from NPM without having to upload Termhelper, ensure that updated versions of Termhelper have any new settings in the lib file that are required to function and saves the need for editing the lib should you update the Termhelper module.
+
+[Contents](Contents) | [Next](Debug Mode)
