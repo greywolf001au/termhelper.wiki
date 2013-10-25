@@ -28,3 +28,5 @@ You should also add a reference to your package.json files dependencies object:
 `
 
 This will ensure that when others are installing your application or module the latest version of Termhelper is also installed. This will also report to npm registry that your application depends on Termhelper when you publish your application. The benefit of this is I can add to or change Termhelper to better suit your application needs and ensure I do not remove methods your application is using.
+
+[Contents](Contents) | [Next](Settings)
