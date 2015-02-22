@@ -10,7 +10,7 @@ For general help or if you would like a method included please contact GreyWolf 
 
 ### IRC server details
 
- IRC Server is currently down due to technical difficulties and will be back soon.
+ IRC Server is finally back online.
 
     Server: irc.epcit.biz
     Port: 6667
